@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Frontend-Employee-App/static/css/main.4447470e.css",
+    "main.js": "/Frontend-Employee-App/static/js/main.78112360.js",
+    "index.html": "/Frontend-Employee-App/index.html",
+    "main.4447470e.css.map": "/Frontend-Employee-App/static/css/main.4447470e.css.map",
+    "main.78112360.js.map": "/Frontend-Employee-App/static/js/main.78112360.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4447470e.css",
+    "static/js/main.78112360.js"
+  ]
+}
