@@ -20,7 +20,7 @@ const Homepage = () => {
 
     async function searchHandler(event) {
         try {
-            const response = await fetch("http://localhost:3000/api/v1/searchEmployee",{
+            const response = await fetch("https://vercel-backend-xt7u.onrender.com/api/v1/searchEmployee",{
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"
